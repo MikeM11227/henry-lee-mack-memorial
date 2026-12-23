@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>Deacon Henry Lee Mack | Memorial Program</title>
+<title>Henry Lee Mack | Memorial Program</title>
 <style>
 :root{color-scheme:dark;--gold:#eac477;--gold-muted:#a98c53;--bg:#091424;--page-width:340px;--zoom:1}
 *{box-sizing:border-box}
@@ -52,7 +52,7 @@ button:disabled{opacity:.35;cursor:default}
 <div class="app" id="app">
 <header>
   <p class="eyebrow">In loving memory</p>
-  <h1>Deacon Henry Lee Mack</h1>
+  <h1>Henry Lee Mack</h1>
   <p class="date">March 4, 1946 – December 17, 2026</p>
 </header>
 <main class="viewer" id="viewer" aria-label="Memorial program pages" tabindex="0">
@@ -70,14 +70,14 @@ button:disabled{opacity:.35;cursor:default}
     <button id="plus" aria-label="Zoom in">+</button>
     <button id="layout" title="Switch between single pages and the inside spread">Single page</button>
     <button id="fullscreen" aria-label="Enter full screen">⛶ Full screen</button>
-    <a class="download-link" href="Henry_Lee_Mack_Memorial_Program.pdf" download>Download program (PDF)</a>
+    <a class="download-link" href="Henry_Lee_Mack_Memorial_Program.pdf?v=20261223-final" download>Download program (PDF)</a>
   </div>
   <p class="hint">Turn pages using the arrows, page edges, or swipe. Zoom to read smaller text.</p>
 </footer>
 </div>
 <script>
 'use strict';
-const sources=["assets/page-1.png", "assets/page-2.png", "assets/page-3.png", "assets/page-4.png"];
+const sources=["assets/page-1.png?v=20261223-final", "assets/page-2.png?v=20261223-final", "assets/page-3.png?v=20261223-final", "assets/page-4.png?v=20261223-final"];
 const titles=['Front cover','Obituary','Order of service','Back cover'];
 const images=sources.map((src,i)=>{const im=new Image();im.src=src;im.alt=titles[i];return im});
 const viewer=document.getElementById('viewer'), book=document.getElementById('book'), stage=document.getElementById('stage'), app=document.getElementById('app');
