@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Deacon Henry Lee Mack | Memorial Program</title>
+<style>
+:root{color-scheme:dark;--gold:#eac477;--gold-muted:#a98c53;--bg:#091424;--page-width:340px;--zoom:1}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#081322;color:#f5f2e9}
+body{background:radial-gradient(ellipse at 50% 35%,#243b58 0%,#101f33 47%,#080f1b 100%);overflow:hidden}
+.app{height:100vh;height:100dvh;display:flex;flex-direction:column;min-height:0}
+header{text-align:center;padding:16px 16px 13px;border-bottom:1px solid #d3b26b35;background:#0a1626e8;flex:none}
+.eyebrow{margin:0;color:#eac477;font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.23em}
+h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(19px,3.3vw,29px);margin:5px 0 2px;line-height:1.13}
+.date{margin:0;color:#ced3dc;font-size:12px}
+.viewer{min-height:0;flex:1;overflow:auto;position:relative;overscroll-behavior:contain;scrollbar-color:#9b814c #101e30}
+.stage{min-width:100%;min-height:100%;width:max-content;padding:22px 26px;display:grid;place-items:center}
+.book{display:flex;align-items:center;justify-content:center;position:relative;perspective:1900px;isolation:isolate;gap:0;transform-style:preserve-3d}
+.page{width:calc(var(--page-width)*var(--zoom));aspect-ratio:5.5/8.5;flex:none;position:relative;box-shadow:0 11px 28px #0008,0 2px 5px #0008;background:#071e41;overflow:hidden}
+.page img,.leaf img{width:100%;height:100%;display:block;object-fit:fill;user-select:none;-webkit-user-drag:none}
+.page.left:after,.page.right:after{content:"";pointer-events:none;position:absolute;inset:0}
+.page.left:after{background:linear-gradient(90deg,transparent 92%,#0004 99%,#0007)}
+.page.right:after{background:linear-gradient(90deg,#0006,transparent 8%)}
+.flip-layer{position:absolute;inset:0;z-index:5;pointer-events:none;perspective:1900px;transform-style:preserve-3d}
+.leaf{position:absolute;top:0;height:100%;width:calc(var(--page-width)*var(--zoom));transform-style:preserve-3d;will-change:transform}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 8px 18px #0006;background:#0a2447}
+.face:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0004,transparent 22%,#fff1 60%,#0002)}
+.face.back{transform:rotateY(180deg)}
+.footer{flex:none;border-top:1px solid #d3b26b35;background:#0a1626ef;padding:9px 14px calc(10px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:7px}
+.controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;max-width:100%}
+button{appearance:none;border:1px solid #a98c536b;background:#17283b;color:#f7efde;min-height:39px;min-width:39px;border-radius:7px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer;touch-action:manipulation}
+button:hover:not(:disabled){background:#2c3e50;border-color:var(--gold)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:disabled{opacity:.35;cursor:default}
+.nav{background:#e6c47c;color:#172132;font-weight:650;border-color:#f3d79a}
+.nav:hover:not(:disabled){background:#ffe2a7}
+.status{font-size:12px;color:#dadde2;text-align:center;min-width:140px;font-variant-numeric:tabular-nums}
+.dots{display:flex;gap:8px;align-items:center}
+.dot{border:1px solid #c0aa77;background:transparent;width:10px;height:10px;min-width:10px;min-height:10px;border-radius:50%;padding:0}
+.dot.active{background:#eac477;box-shadow:0 0 0 3px #eac47724}
+.sep{width:1px;height:25px;background:#a98c5360;margin:0 2px}
+.hint{font-size:11px;color:#b2bac8;margin:0;text-align:center}
+@media(max-width:600px){
+ header{padding:10px 8px 9px}.stage{padding:12px 9px}.footer{padding-top:8px;gap:6px}.controls{gap:5px}button{padding:7px 9px;min-height:40px;font-size:12px}.sep{display:none}.hint{display:none}.status{min-width:100px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.download-link{display:inline-flex;align-items:center;justify-content:center;color:#172132;background:#e6c47c;border:1px solid #f3d79a;border-radius:7px;padding:8px 13px;text-decoration:none;min-height:39px;font-size:13px;font-weight:650}.download-link:hover{background:#ffe2a7}.download-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}</style>
+</head>
+<body>
+<div class="app" id="app">
+<header>
+  <p class="eyebrow">In loving memory</p>
+  <h1>Deacon Henry Lee Mack</h1>
+  <p class="date">March 4, 1946 – December 17, 2026</p>
+</header>
+<main class="viewer" id="viewer" aria-label="Memorial program pages" tabindex="0">
+  <div class="stage" id="stage"><div class="book" id="book"></div></div>
+</main>
+<footer class="footer">
+  <div class="dots" id="dots" aria-label="Jump to page"></div>
+  <div class="controls">
+    <button class="nav" id="prev" aria-label="Previous page">‹ Previous</button>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <button class="nav" id="next" aria-label="Next page">Next ›</button>
+    <span class="sep" aria-hidden="true"></span>
+    <button id="minus" aria-label="Zoom out">−</button>
+    <button id="fit" title="Reset zoom">Fit</button>
+    <button id="plus" aria-label="Zoom in">+</button>
+    <button id="layout" title="Switch between single pages and the inside spread">Single page</button>
+    <button id="fullscreen" aria-label="Enter full screen">⛶ Full screen</button>
+    <a class="download-link" href="Henry_Lee_Mack_Memorial_Program.pdf" download>Download program (PDF)</a>
+  </div>
+  <p class="hint">Turn pages using the arrows, page edges, or swipe. Zoom to read smaller text.</p>
+</footer>
+</div>
+<script>
+'use strict';
+const sources=["assets/page-1.png", "assets/page-2.png", "assets/page-3.png", "assets/page-4.png"];
+const titles=['Front cover','Obituary','Order of service','Back cover'];
+const images=sources.map((src,i)=>{const im=new Image();im.src=src;im.alt=titles[i];return im});
+const viewer=document.getElementById('viewer'), book=document.getElementById('book'), stage=document.getElementById('stage'), app=document.getElementById('app');
+const $=id=>document.getElementById(id);
+let single=window.matchMedia('(max-width: 700px)').matches, index=0, zoom=1, busy=false, animationToken=0;
+const groups=()=>single?[[0],[1],[2],[3]]:[[0],[1,2],[3]];
+const viewIndex=()=>groups().findIndex(g=>g.includes(index));
+function size(){
+ const group=groups()[viewIndex()], n=group.length;
+ const pad=window.innerWidth<=600?18:52, vertical=window.innerWidth<=600?24:44;
+ const w=Math.min((viewer.clientWidth-pad)/n, (viewer.clientHeight-vertical)*5.5/8.5, 650);
+ document.documentElement.style.setProperty('--page-width',Math.max(100,w)+'px');
+ document.documentElement.style.setProperty('--zoom',zoom);
+}
+function pageEl(n, cls=''){
+ const el=document.createElement('div');el.className='page '+cls;el.dataset.page=n;
+ el.append(images[n].cloneNode());return el;
+}
+function render(){
+ book.replaceChildren();
+ const group=groups()[viewIndex()];
+ group.forEach((n,i)=>book.append(pageEl(n,group.length===2?(i===0?'left':'right'):'')));
+ size();
+ $('prev').disabled=viewIndex()===0||busy;
+ $('next').disabled=viewIndex()===groups().length-1||busy;
+ $('minus').disabled=zoom<=1||busy;$('plus').disabled=zoom>=3||busy;
+ $('fit').textContent=zoom===1?'Fit':Math.round(zoom*100)+'%';
+ $('layout').textContent=single?'Two pages':'Single page';
+ $('status').textContent=group.length===2?'Pages 2–3 of 4':titles[group[0]]+' · '+(group[0]+1)+'/4';
+ $('dots').replaceChildren();
+ titles.forEach((t,i)=>{const b=document.createElement('button');b.className='dot'+(group.includes(i)?' active':'');b.title=t;b.setAttribute('aria-label',t);b.setAttribute('aria-current',group.includes(i)?'page':'false');b.onclick=()=>go(i);$('dots').append(b)});
+}
+function go(target){
+ if(busy||!Number.isInteger(target)||target<0||target>3||groups()[viewIndex()].includes(target))return;
+ const old=groups()[viewIndex()].slice(), direction=target>index?1:-1;
+ const oldPage=direction>0?old[old.length-1]:old[0];
+ const oldNum=oldPage;
+ index=target;
+ const upcoming=groups()[viewIndex()].slice();
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||zoom>1){render();viewer.scrollTo(0,0);return;}
+ busy=true;render();
+ const layer=document.createElement('div');layer.className='flip-layer';
+ const leaf=document.createElement('div');leaf.className='leaf';
+ // A double-sided leaf rotates from its bound edge, with the next printed surface on the reverse.
+ const isSpread=upcoming.length===2;
+ leaf.style.left=isSpread?(direction>0?'50%':'0'):'0';
+ leaf.style.transformOrigin=direction>0?'left center':'right center';
+ const front=document.createElement('div');front.className='face';front.append(images[oldNum].cloneNode());
+ const reverse=document.createElement('div');reverse.className='face back';reverse.append(images[direction>0?upcoming[0]:upcoming[upcoming.length-1]].cloneNode());
+ leaf.append(front,reverse);layer.append(leaf);book.append(layer);
+ const token=++animationToken;
+ const a=leaf.animate([{transform:'rotateY(0deg)',filter:'brightness(1)'},{transform:'rotateY('+(-90*direction)+'deg)',filter:'brightness(.78)',offset:.49},{transform:'rotateY('+(-180*direction)+'deg)',filter:'brightness(1)'}],{duration:720,easing:'cubic-bezier(.36,.04,.19,1)',fill:'forwards'});
+ const done=()=>{if(token!==animationToken)return;layer.remove();busy=false;render();};
+ a.onfinish=done;a.oncancel=done;
+}
+function step(direction){const i=viewIndex()+direction,g=groups();if(i>=0&&i<g.length)go(g[i][0]);}
+function setZoom(value){if(busy)return;zoom=Math.round(Math.max(1,Math.min(3,value))*100)/100;render();if(zoom===1)viewer.scrollTo(0,0);}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('minus').onclick=()=>setZoom(zoom-.25);$('plus').onclick=()=>setZoom(zoom+.25);$('fit').onclick=()=>setZoom(1);
+$('layout').onclick=()=>{if(busy)return;single=!single;zoom=1;render();viewer.scrollTo(0,0)};
+$('fullscreen').onclick=async()=>{
+ try{if(document.fullscreenElement||document.webkitFullscreenElement){await (document.exitFullscreen?document.exitFullscreen():document.webkitExitFullscreen());}
+ else if(app.requestFullscreen){await app.requestFullscreen();}else if(app.webkitRequestFullscreen){app.webkitRequestFullscreen();}else{$('fullscreen').textContent='Full screen unavailable';}}
+ catch(e){$('fullscreen').textContent='Full screen unavailable';}
+};
+function fullLabel(){let active=!!(document.fullscreenElement||document.webkitFullscreenElement);$('fullscreen').textContent=active?'⛶ Exit full screen':'⛶ Full screen';$('fullscreen').setAttribute('aria-label',active?'Exit full screen':'Enter full screen');size();}
+document.addEventListener('fullscreenchange',fullLabel);document.addEventListener('webkitfullscreenchange',fullLabel);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();step(1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();step(-1)}else if(e.key==='Home'){e.preventDefault();go(0)}else if(e.key==='End'){e.preventDefault();go(3)}});
+let touch=null, suppressClick=0;
+viewer.addEventListener('touchstart',e=>{if(e.touches.length===1&&zoom===1)touch={x:e.touches[0].clientX,y:e.touches[0].clientY};else touch=null},{passive:true});
+viewer.addEventListener('touchend',e=>{if(!touch)return;const t=e.changedTouches[0],dx=t.clientX-touch.x,dy=t.clientY-touch.y;touch=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){suppressClick=Date.now()+400;step(dx<0?1:-1)}},{passive:true});
+book.addEventListener('click',e=>{if(zoom>1||Date.now()<suppressClick)return;const r=book.getBoundingClientRect(),f=(e.clientX-r.left)/r.width;if(f<.2)step(-1);else if(f>.8||index===0)step(1)});
+new ResizeObserver(size).observe(viewer);
+render();
+</script>
+</body>
+</html>
