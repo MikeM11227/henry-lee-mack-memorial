@@ -70,14 +70,14 @@ button:disabled{opacity:.35;cursor:default}
     <button id="plus" aria-label="Zoom in">+</button>
     <button id="layout" title="Switch between single pages and the inside spread">Single page</button>
     <button id="fullscreen" aria-label="Enter full screen">⛶ Full screen</button>
-    <a class="download-link" href="Henry_Lee_Mack_Memorial_Program.pdf?v=20261223-final" download>Download program (PDF)</a>
+    <a class="download-link" href="Henry_Lee_Mack_Memorial_Program.pdf?v=20261223-cooking" download>Download program (PDF)</a>
   </div>
   <p class="hint">Turn pages using the arrows, page edges, or swipe. Zoom to read smaller text.</p>
 </footer>
 </div>
 <script>
 'use strict';
-const sources=["assets/page-1.png?v=20261223-final", "assets/page-2.png?v=20261223-final", "assets/page-3.png?v=20261223-final", "assets/page-4.png?v=20261223-final"];
+const sources=["assets/page-1.png?v=20261223-final", "assets/page-2.png?v=20261223-cooking", "assets/page-3.png?v=20261223-final", "assets/page-4.png?v=20261223-final"];
 const titles=['Front cover','Obituary','Order of service','Back cover'];
 const images=sources.map((src,i)=>{const im=new Image();im.src=src;im.alt=titles[i];return im});
 const viewer=document.getElementById('viewer'), book=document.getElementById('book'), stage=document.getElementById('stage'), app=document.getElementById('app');
